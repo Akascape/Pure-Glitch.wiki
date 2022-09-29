@@ -17,7 +17,7 @@ Note: This image viewer is in beta stage and cannot display broken PNG images, s
 
 Sometimes the results may look different with different image viewers, so in that case take screenshots of the file or try to change the format to make it stable. Just like using different file formats will change the resulting effects, changing the compression settings for each file format on the original source image can also have a big impact.
 
-## Here is the workflow(video) you can follow:
+## Here is the workflow(video) you can watch:
 
 [<img src=https://user-images.githubusercontent.com/89206401/192951704-56232e1d-eb6e-4e6a-bc82-e551f0a70f88.png width=50% height=50%>](https://user-images.githubusercontent.com/89206401/192951032-c45fca74-4ee5-4d16-ad2c-561592fa0eee.mp4)
 
