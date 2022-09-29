@@ -1,12 +1,17 @@
+# Default Image Viewer
 **The third option in the menu is the viewer**
 
 <img src=https://user-images.githubusercontent.com/89206401/192947023-eebfdece-34dd-4723-af57-01d469d54a91.png width=50% height=50%>
 
-After pressing the glitch button, you will get the "Done!" message and then you can directly view the output file by clicking the viewer button in the menu.
+
+- After pressing the glitch button, you will get the "Done!" message.
+- Then you can directly view the output file by clicking the viewer button in the menu.
 
 Note: This image viewer is in beta stage and cannot display broken PNG images, so please ignore the viewer and view your results in any different image viewer.
 
 *If you want to contribute, then you can help by fixing the image viewer for broken PNG images.*
+
+<img src=https://user-images.githubusercontent.com/89206401/192953105-f8e06144-fa95-4013-8959-903a75add83f.png width=30% height=30%>
 
 ## Result Variations
 
