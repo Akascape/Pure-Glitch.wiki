@@ -10,3 +10,7 @@ Welcome to the Pure-Glitch wiki!
 - Inbuilt Image viewer (currently in beta stage)
 - Gives only pure/original glitches 
 
+# Examples
+- View this Gallery page to see the examples created with Pure-Glitch
+
+[<img src="https://img.shields.io/badge/GALLERY-informational?&color=green&style=for-the-badge" width="120">](https://github.com/Akascape/Pure-Glitch/blob/Gallery/GALLERY.md)
