@@ -29,7 +29,9 @@ These are some different techniques for the corruption process.
 * `Repeat width` -Amount of bytes to repeat.
 
 ## Output File
-Here you can choose the export file name. If you use replace, then files will be replaced whenever you glitched it, otherwise it will automatically set to new file name.
+Here you can choose the export file name. 
+
+If you select `replace`, then the output file will be replaced whenever you glitched it, otherwise it will automatically set to new file name and then save it.
 
 ## Randomizer
 This button can help you to generate random results by randomly adjusting the sliders/modes.
